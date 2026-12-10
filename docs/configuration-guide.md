@@ -266,7 +266,7 @@ On `ss1`, wait in **Clients** until `MANAGEMENT` is REGISTERED.
    * **Service URL**: the management services address, `https://cs:4002/managementservice/manage/`
    * **Timeout**: keep the default.
    * **Verify TLS certificate**: unchecked.
-   * **Apply to all in WSDL**: checked.
+   * **Apply to all in WSDL**: Select the checkbox for each field.
 6. Press **Save** and close the dialog.
 7. Go to the **Service clients** tab and press **Add subject**.
 8. Select **Security server owners** and press **Next**.
